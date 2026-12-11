@@ -1,0 +1,253 @@
+**DataTypes**
+
+**{**
+
+**1.Numerical**
+
+* **Int**
+* **Float**
+* **Complex**
+
+
+
+
+
+**2.Sequential Datatype**
+
+
+
+* **List**
+
+\-Mutable
+
+\-Hetrogenous
+
+\-\[]
+
+
+
+* **Tuple**
+
+\-Immutable
+
+\-Hetrogenous
+
+\-()
+
+
+
+* **Range**
+
+\-range(start,end,step)
+
+\-Immutable
+
+\-start value is **included(Optional)**(default=0)
+
+\-end value is **excluded(Mandatory)**(n+1)
+
+**-**step is optional(default=1)
+
+
+
+* **string**
+
+\-Immutable
+
+\-Homogenous
+
+\-(" "),(' '),(''' '''),(""" """)
+
+
+
+**3.Mapping Datatype**
+
+
+
+* **Dictionary**
+
+\-Mutable
+
+\-Key Value pair
+
+\-Keys are unique
+
+\-Values can be duplicate
+
+\-{ }
+
+
+
+**4 .Sets**
+
+
+
+* **Set**
+
+\-unordered
+
+\-Mutable
+
+\-Elements in the set are immutable
+
+\-Duplicates are not allowed
+
+\-{ }
+
+
+
+* **Frozen Set**
+
+**-**Immutable
+
+\-Unordered
+
+\-Duplicates are not allowed
+-{ }
+
+
+
+**5.Boolean**
+print(bool(0))
+
+False
+
+print(bool(0.0))
+
+False
+
+print(bool(" "))
+
+True
+
+print(bool({ }))
+
+False
+
+print(True+True)
+
+2
+
+print(False+True)
+
+1
+
+print(False+False)
+
+0
+
+**}**
+
+
+
+
+**Typeconverting(Implicit)
+Typecasting(Explicit)
+
+
+
+Opertors**
+
+
+
+
+**1.Airthematic
+-(+,-,\*,/,//,\*\*)
+
+2.Relationl**
+
+**-(<,>,<=,>=,==.!=)**
+
+
+
+**3.Logical**
+
+**-(and,or,not)**
+
+
+**4.Assignament**
+
+**-(+=.-=,\*=,)**
+
+
+**5.**
+
+
+08/12/26-Day 2
+
+operator precedence & Associativity:
+
+Reverse of the number:
+
+n = int(input("Enter the value: "))
+rev = 0;
+while n > 0:
+  rem = n % 10
+  rev = rev * 10 + rem
+  n = n// 10
+  print(rev)
+
+
+  Palindrome:
+
+
+n = int(input("Enter the value: "))
+temp = n
+rev = 0
+while (n!=0):
+  rem = n % 10
+  rev = rev * 10 + rem
+  n = n // 10
+if temp == rev:
+    print("Palindrome")
+else :
+    print("Not a  aplindrome")
+
+
+
+
+Amstrong:
+
+n = int(input("Enter the  number : "))
+count = 0;
+sum = 0
+temp = n
+num = n
+while n > 0:
+  count += 1
+  n = n//10
+while num >0:
+  rem = num % 10
+  sum = sum+(rem**count)
+  num = num//10
+if(sum == temp):
+    print("Amstrong")
+else:
+    print("not an Amstrong")
+
+
+Prime or not:
+
+n = int(input("enter the number:"))
+count = 0
+for i in range (1,n+1):
+  if(n%i==0):
+    count +=1
+if (count == 2 ):
+  print ("prime")
+else:
+  print("Not a prime")
+
+
+Perfect Number
+
+n = int(input("enter the number: "))
+sum = 0
+for i in range(1,n):
+  if(n%i==0):
+    sum = sum + i
+if (sum == n):
+  print("Perfect number")
+else:
+  print("Not a perefct number")
+ 
